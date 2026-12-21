@@ -23,15 +23,15 @@ I'm currently looking for my first professional opportunity in software developm
 
 ### [BackEndChris](https://github.com/BackEndChris/backendchris-portfolio)
 
-Personal portfolio application with a custom administration panel, automated deployment and independently managed infrastructure.
+Personal portfolio application with a custom administration panel, scripted deployment with rollback and separately managed infrastructure.
 
 ### [LARP Finance](https://github.com/BackEndChris/larp-finance)
 
-Backend reference implementation of a cryptocurrency trading simulation platform, currently being developed further as a separate full-stack application.
+Backend reference implementation of a stock and cryptocurrency trading simulator, developed further as a separate full-stack application.
 
 ### [RouteWise](https://github.com/BackEndChris/RouteWise)
 
-Travel cost and journey duration comparison prototype.
+Travel cost comparison prototype; train and coach fares are estimates.
 
 ### [Pokémon API](https://github.com/BackEndChris/pokemon_api)
 
